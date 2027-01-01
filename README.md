@@ -30,7 +30,7 @@ The website focuses on a modern, professional design with clear navigation and s
 
 ## Screenshots
 
-Screenshots of all 10 website pages are available in the [`screenshots`](screenshots/) folder.
+Screenshots of all 10 website pages are available in the [`screenshots`](Screenshots/) folder.
 
 ## Project Structure
 
