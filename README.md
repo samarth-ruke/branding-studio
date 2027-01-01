@@ -34,9 +34,8 @@ Screenshots of all 10 website pages are available in the [`screenshots`](screens
 
 ## Project Structure
 
-- `screenshots/` – Screenshots of all website pages
-- `theme/` – Theme-related files
-- `plugins/` – Plugin-related files
+- `Screenshots/` – Screenshots of all website pages
+
 
 ## Development Environment
 
