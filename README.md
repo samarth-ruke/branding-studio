@@ -1,8 +1,6 @@
-# branding-studio
-A professional 10-page business website for custom printing and branding solutions, developed using WordPress, Elementor and Blocksy.
 # Branding Studio – Custom Printing & Branding Website
 
-A professional business website developed for a custom printing and branding solutions company using WordPress, Elementor and Blocksy.
+A professional 10-page business website for custom printing and branding solutions, developed using WordPress, Elementor and Blocksy.
 
 ## Project Overview
 
@@ -32,35 +30,13 @@ The website focuses on a modern, professional design with clear navigation and s
 
 ## Screenshots
 
-### 01. Home
-![Homepage](screenshots/01-homepage.png)
+Screenshots of all 10 website pages are available in the [`screenshots`](screenshots/) folder.
 
-### 02. About Us
-![About Us](screenshots/02-about-us.png)
+## Project Structure
 
-### 03. Our Services
-![Our Services](screenshots/03-our-services.png)
-
-### 04. Portfolio
-![Portfolio](screenshots/04-portfolio.png)
-
-### 05. Contact Us
-![Contact Us](screenshots/05-contact-us.png)
-
-### 06. UV Digital Printing
-![UV Digital Printing](screenshots/06-uv-digital-printing.png)
-
-### 07. Laser / Engraving Printing
-![Laser Engraving](screenshots/07-laser-engraving.png)
-
-### 08. DTF Printing
-![DTF Printing](screenshots/08-dtf-printing.png)
-
-### 09. DTF Stickers Printing
-![DTF Stickers](screenshots/09-dtf-stickers.png)
-
-### 10. UV DTF Printing
-![UV DTF Printing](screenshots/10-uv-dtf-printing.png)
+- `screenshots/` – Screenshots of all website pages
+- `theme/` – Theme-related files
+- `plugins/` – Plugin-related files
 
 ## Development Environment
 
