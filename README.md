@@ -1,46 +1,81 @@
-# Branding Studio – Custom Printing & Branding Website
+# Branding Studio | Custom Printing & Branding Website
 
-A professional 10-page business website for custom printing and branding solutions, developed using WordPress, Elementor and Blocksy.
+A professionally designed, 10-page business website developed using WordPress, Elementor and the Blocksy theme. The website showcases custom printing services, branding solutions, company information and previous work.
 
 ## Project Overview
 
-This project involves designing and developing a multi-page business website to showcase printing services, branding solutions, company information and previous work.
+Branding Studio is a business website created for a custom printing and branding solutions company.
 
-The website focuses on a modern, professional design with clear navigation and service-oriented content.
+The project focuses on creating a modern website with clear navigation, organized service information and a professional presentation of the company's offerings.
+
+The website was designed and developed using Elementor's visual page builder and the Blocksy WordPress theme.
+
+## Key Features
+
+- 10 custom-designed website pages
+- Service-focused page layouts
+- Professional homepage design
+- Dedicated pages for individual printing services
+- Portfolio section to showcase previous work
+- Contact page for customer enquiries
+- Consistent website layout and navigation
 
 ## Technologies Used
 
-- WordPress
-- Elementor
-- Blocksy Theme
-- LocalWP
+| Technology | Purpose |
+|---|---|
+| WordPress | Website development platform |
+| Elementor | Visual page design and layout |
+| Blocksy | WordPress theme |
+| LocalWP | Local development environment |
 
 ## Website Pages
 
-1. Home
-2. About Us
-3. Our Services
-4. Portfolio / Our Work
-5. Contact Us
-6. UV Digital Printing
-7. Laser / Engraving Printing
-8. DTF Printing
-9. DTF Stickers Printing
-10. UV DTF Printing
+| No. | Page |
+|---|---|
+| 01 | Home |
+| 02 | About Us |
+| 03 | Our Services |
+| 04 | Portfolio / Our Work |
+| 05 | Contact Us |
+| 06 | UV Digital Printing |
+| 07 | Laser / Engraving Printing |
+| 08 | DTF Printing |
+| 09 | DTF Stickers Printing |
+| 10 | UV DTF Printing |
 
 ## Screenshots
 
-Screenshots of all 10 website pages are available in the [`screenshots`](Screenshots/) folder.
+Screenshots of all 10 website pages are available in the [`Screenshots`](Screenshots/) folder.
 
 ## Project Structure
 
-- `Screenshots/` – Screenshots of all website pages
-
+```text
+branding-studio/
+├── README.md
+└── Screenshots/
+    ├── 01-homepage.png
+    ├── 02-about-us.png
+    ├── 03-our-services.png
+    ├── 04-portfolio.png
+    ├── 05-contact-us.png
+    ├── 06-uv-digital-printing.png
+    ├── 07-laser-engraving.png
+    ├── 08-dtf-printing.png
+    ├── 09-dtf-stickers.png
+    └── 10-uv-dtf-printing.png
+```
 
 ## Development Environment
 
-Developed and tested locally using LocalWP. The website has not been deployed or hosted online.
+The website was developed and tested locally using LocalWP.
+
+**Deployment Status:** Not deployed. The project is currently maintained as a local WordPress development project.
 
 ## Project Status
 
-Development project completed locally.
+Completed – 10 website pages designed and developed.
+
+---
+
+Developed using WordPress, Elementor and Blocksy.
